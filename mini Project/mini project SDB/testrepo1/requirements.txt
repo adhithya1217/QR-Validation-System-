@@ -1,0 +1,8 @@
+flask
+opencv-python
+numpy
+qrcode
+easyocr
+Pillow
+pyzbar
+requests
